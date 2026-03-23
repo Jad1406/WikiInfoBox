@@ -1,0 +1,36 @@
+# Virtual environment
+venv/
+.env
+.venv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Collected data (large, generated at runtime)
+data/raw_html/
+data/json/
+data/cleaned_json/
+data/trees/
+
+# Generated outputs
+outputs/diffs/
+outputs/edit_scripts/
+outputs/patched/
+outputs/reconstructed_infobox/
+outputs/dataset_build_summary.json
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,923 @@
+{
+    "label": "Lebanon",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Beirut",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "33°54′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "35°32′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "33.900°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "35.533°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "33.900;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "35.533",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Local vernacular",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Lebanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognised minority language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "French",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "95%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arab",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Armenian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2024)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "53.31%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26.84%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Shia",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.64%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Alawite",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26.55%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sunni",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41.40%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28.11%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "8.30%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Orthodox",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.92%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Armenian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Apostolic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.53%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Protestant",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.64%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.21%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Druze",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.08%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "No",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Lebanese",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "confessionalism",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Joseph",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Aoun",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Nawaf",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Salam",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Speaker of the Parliament",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Nabih",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Berri",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Emirate of Mount Lebanon",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1516",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Double Qaim-Maqamate of Mount Lebanon",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1843",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Mount Lebanon Mutasarrifate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "9",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "June",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1861",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Greater Lebanon",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "September",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1920",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "23",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1926",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Independence declared",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "22",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "November",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1943",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "French mandate ended",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "24",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1945",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Withdrawal of French forces",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "17",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "April",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1946",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Israeli troops withdrawn",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "24",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2000",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Syrian troops withdrawn",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "30",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "April",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2005",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$21.780",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "103rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1.8",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "5,364,482",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "117th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "513/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(1,328.7/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2022",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$3,283",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "133rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2022",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2011)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "31.8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.752",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "102nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Lebanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "pound",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "LBP",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EET",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EEST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+961",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "LB",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".lb",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".لبنان",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

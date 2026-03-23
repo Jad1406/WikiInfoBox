@@ -1,0 +1,838 @@
+{
+    "label": "Turkey",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Ankara",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39°55′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "32°51′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39.917°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "32.850°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39.917;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "32.850",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Istanbul",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41°1′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28°57′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41.017°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28.950°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41.017;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28.950",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Turkish",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Spoken languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Predominantly",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Turkish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "List",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kurdish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Zaza",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Circassian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Laz",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Greek",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Armenian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Albanian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bosnian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bulgarian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "languages",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Turkish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Turk",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Recep",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tayyip",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Erdoğan",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Cevdet",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Yılmaz",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Speaker",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Numan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kurtulmuş",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Chief Justice",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Kadir",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Özkaya",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Grand",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "National",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ottoman Empire",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "c.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1299",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "War of Independence",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "19",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1919",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government of the Grand National Assembly",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "23",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "April",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1920",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Sultanate abolished",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "November",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1922",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Treaty of Lausanne",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "24",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1923",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Republic declared",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "29",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1923",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "9",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "November",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1982",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$1.57",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "trillion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "16th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2.03",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "December 2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "86,092,168",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "18th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "112",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(290.1/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "83rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$18,200",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "62nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "44.5",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.853",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "51st",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Turkish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "lira",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "₺",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "TRY",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "TRT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+90",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "TR",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".tr",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

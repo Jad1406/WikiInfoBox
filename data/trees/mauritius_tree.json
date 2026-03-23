@@ -1,0 +1,786 @@
+{
+    "label": "Mauritius",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Port",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Louis",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "20°12′S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "57°30′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "20.2°S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "57.5°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-20.2;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "57.5",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "None",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "de",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "jure",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "French",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "de",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "facto",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Language spoken at home (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "90.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mauritian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Creole",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bhojpuri",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "French",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "67%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Indian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Creole",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chinese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "French",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "47.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hinduism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "32.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "18.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "none",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Mauritian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Dharam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Gokhool",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice-President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Robert",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hungley",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Navin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ramgoolam",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Deputy Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Vacant",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Speaker of the National Assembly",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Shirin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Aumeeruddy-Cziffra",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "National",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Constitution of Mauritius",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1968",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Republic",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1992",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$16.515",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "133rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.07",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2022 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1,235,260",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "605.5/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(1,568.2/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "18th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$13,099",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "69th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2017)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "36.8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.806",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "73rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Mauritian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "rupee",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "MUR",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "MUT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "dd/mm/yyyy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "AD",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+230",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "MU",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".mu",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

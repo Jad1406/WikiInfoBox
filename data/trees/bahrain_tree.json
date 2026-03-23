@@ -1,0 +1,740 @@
+{
+    "label": "Bahrain",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Manama",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26°13′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "50°35′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26.217°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "50.583°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26.217;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "50.583",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official language and national language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "53.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arabs",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "43.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "South",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Asians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Africans",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "North",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Americans",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "74.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "official",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "non-Muslim",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Bahraini",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "semi-constitutional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "monarchy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "an",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "authoritarian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "government",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "King",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Hamad",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "bin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Isa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Al",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Khalifa",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Crown Prince and Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Salman",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "bin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hamad",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Al",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Khalifa",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "National",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Consultative",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Council",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Council",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Representatives",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Al Khalifa dynasty",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1783",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Declared independence",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "14",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "August",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1971",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Independence from United Kingdom",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "15",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "August",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1971",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Kingdom of Bahrain",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "14",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "February",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2002",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$49.190",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "95th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "negligible",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2021 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1,463,265",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "149th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2020 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1,501,635",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1,864/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(4,827.7/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2026",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$29,780",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "40th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2026",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.899",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "38th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Bahraini",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "dinar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BHD",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "AST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+973",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "BH",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".bh",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

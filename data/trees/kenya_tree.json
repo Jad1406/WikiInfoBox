@@ -1,0 +1,900 @@
+{
+    "label": "Kenya",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Nairobi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1°16′S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "36°48′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.267°S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "36.800°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-1.267;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "36.800",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "38°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "38°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "38",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Swahili",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "National language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Swahili",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2019 census)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "17.13%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kikuyu",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "14.35%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Luhya",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.37%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kalenjin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10.65%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Luo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.81%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kamba",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.85%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Somali",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.68%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kisii",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.23%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mijikenda",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.15%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Meru",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.78%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2019 census)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "85.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "traditional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "faiths",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Kenyan",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "William",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ruto",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Deputy President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Kithure",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kindiki",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Senate Speaker",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Amason",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kingi",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Assembly Speaker",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Moses",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Wetangula",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Chief Justice",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Martha",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Koome",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Senate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "National",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Dominion",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1963",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Republic",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1964",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current Constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "27",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "August",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2010",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$140.87",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "59th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2.3",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "53,330,978",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2019 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "47,564,296",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "82/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(212.4/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "124th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2026",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$2,600",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "150th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2026",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "38.7",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.628",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "143rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Kenyan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "shilling",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "KES",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "East",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Africa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Time",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "dd/mm/yy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "AD",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+254",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "KE",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".ke",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

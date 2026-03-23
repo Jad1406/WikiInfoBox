@@ -1,0 +1,907 @@
+{
+    "label": "Italy",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Rome",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41°54′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12°29′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41.900°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12.483°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41.900;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12.483",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Italian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "a",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Nationality (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "91%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Italian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Native languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "See",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "main",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "article",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "84%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "irreligion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Italian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sergio",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mattarella",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Giorgia",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Meloni",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President of the Senate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Ignazio",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "La",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Russa",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President of the Chamber of Deputies",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Lorenzo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Fontana",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Senate",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "the",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Chamber",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Deputies",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Italic peoples",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Antiquity",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ancient Rome Roman Italy",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "753",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BC–476",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "AD",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Roman-Barbarian kingdoms Byzantine Italy",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Early",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Middle",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ages",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Italian city-states and regional polities",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Middle",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ages",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "and",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Modern",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "period",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Kingdom of Italy",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1861–1946",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "17",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1861",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ";",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "165",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "years",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "ago",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1861-03-17",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Italian Empire",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1882–1960",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Italian Republic",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "June",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1946",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ";",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "79",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "years",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "ago",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1946-06-02",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$2.423",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "trillion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "8th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1.24",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(2015)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "58,915,561",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "25th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "195.5/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(506.3/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "72nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$41,091",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "27th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "32.5",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.915",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "29th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Euro",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(€)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "b",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EUR",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CET",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CEST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+39",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "c",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "IT",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".it",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

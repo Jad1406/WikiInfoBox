@@ -1,0 +1,1044 @@
+{
+    "label": "Myanmar",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Naypyidaw",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "21°00′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "96°00′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "21.000°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "96.000°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "21.000;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "96.000",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Yangon",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Burmese",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognised regional languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Chin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kachin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Karen",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kayah",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mon",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rakhine",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Shan",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2019 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "68.78%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bamar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.69%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Karen",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.61%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rakhine",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.51%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Shan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.19%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mon",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.09%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.50%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kachin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.39%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Karenni",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion ( 2014 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "87.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Buddhism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "official",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.91%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Protestantism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.29%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholicism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "folk",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hinduism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Burmese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Myanmar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Myanma",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "assembly-independent",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "a",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "military",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "junta",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Min",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Aung",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hlaing",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(acting)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "SSPC Chairman",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Min",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Aung",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hlaing",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "SSPC Vice Chairman",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Soe",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Win",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Nyo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Saw",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Pyidaungsu",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hluttaw",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Amyotha",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hluttaw",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Pyithu",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hluttaw",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Pagan era",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "23",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "849",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Taungoo era",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "16",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1510",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Konbaung era",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "29",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "February",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1752",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Colonial era",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1886",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Independence from the United Kingdom",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1948",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "1962 coup d'état",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1962",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "1988 coup d'état",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "18",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "September",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1988",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "29",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2008",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2021 coup d'état",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "February",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2021",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$60.560",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "87th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "3.06",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2022 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "55,770,232",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "217/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(83.8/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "127th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$1,110",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "164th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2017)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "30.7",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.609",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "150th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Myanmar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "kyat",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(K)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "MMK",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+06:30",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "MMT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+95",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "MM",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".mm",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

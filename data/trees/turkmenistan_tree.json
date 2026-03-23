@@ -1,0 +1,730 @@
+{
+    "label": "Turkmenistan",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Ashgabat",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "37°58′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "58°20′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "37.967°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "58.333°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "37.967;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "58.333",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Turkmen",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "86.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Turkmens",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Uzbeks",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Russians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Baloch",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "95.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Turkmenistani",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Turkmen",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "a",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "totalitarian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "hereditary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "dictatorship",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Serdar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Berdimuhamedow",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Deputy Chairman of the Cabinet of Ministers",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Raşit",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Meredow",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Chairman of the People's Council",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Gurbanguly",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Berdimuhamedow",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Chairperson of the Assembly",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Dünýägözel",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Gulmanowa",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Chairman of the Supreme Court",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Begenç",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hojamgulyýew",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Declared",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "22",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "August",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1990",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognized",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "26",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1991",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$89.05",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "78th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "24,069",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(9,293",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "4.9",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2022 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "7,057,841",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "105th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "14.4/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(37.3/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "221st",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$13,334",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "72nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (1998)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "40.8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.764",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "95th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Manat",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "TMT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+05:00",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "TMT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+993",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "TM",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".tm",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

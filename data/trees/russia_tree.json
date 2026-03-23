@@ -1,0 +1,861 @@
+{
+    "label": "Russia",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Moscow",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "55°45′21″N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "37°37′02″E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "55.75583°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "37.61722°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "55.75583;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "37.61722",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official language and national language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Russian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognised regional languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "35",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "regional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "official",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "languages",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2021; including Crimea )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "71.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Russian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tatar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bashkir",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chechen",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "11.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "11.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "not",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "reported",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Russian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Federal",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "semi-presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "an",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "authoritarian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "dictatorship",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Vladimir",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Putin",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Mikhail",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mishustin",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Federal",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Federation",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Council",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "State",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Duma",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Kievan Rus'",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "882",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vladimir-Suzdal",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1157",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Principality of Moscow",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1282",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Tsardom of Russia",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "16",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1547",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Russian Empire",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "November",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1721",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Monarchy abolished",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "15",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1917",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Soviet Union",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "30",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1922",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Declaration of State Sovereignty",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "June",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1990",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Russian Federation",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1991",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1993",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$2.541",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "trillion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "13",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(including",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "swamps)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "146,028,325",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(including",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Crimea)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "143,569,049",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(excluding",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Crimea)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "8.4/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(21.8/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "187th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$17,446",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "68th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "36.0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.832",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "64th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Russian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "ruble",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "₽",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "RUB",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "to",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+12",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+7",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "RU",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".ru",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".рф",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

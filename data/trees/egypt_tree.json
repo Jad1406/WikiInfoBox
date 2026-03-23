@@ -1,0 +1,797 @@
+{
+    "label": "Egypt",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Cairo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "30°2′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "31°13′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "30.033°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "31.217°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "30.033;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "31.217",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "National language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Egyptian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "See",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "in",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Egypt",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Egyptian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "semi-presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "an",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "authoritarian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "government",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Abdel",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Fattah",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "el-Sisi",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Mostafa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Madbouly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Senate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Representatives",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Unification of Upper and Lower Egypt",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "c.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3150",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BC",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Fatimid Caliphate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "c.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "973",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ayyubid dynasty inaugurated",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "c.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1171",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Mamluk Egypt",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "c.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1261",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Alawiyya dynasty inaugurated",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "9",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1805",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Declaration of Independence",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "28",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "February",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1922",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Revolution Day",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "23",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1952",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Republic declared",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "18",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "June",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1953",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "18",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2014",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$347.342",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "44th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.632",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "July 2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "107,868,296",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2017 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "94,798,827",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "106.8/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(276.6/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "102nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$3,174",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "138th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "28.5",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "low",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.754",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "100th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Egyptian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "pound",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(LE/E£/£E)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EGP",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EET",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EEST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+20",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "EG",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".eg",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "مصر.",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

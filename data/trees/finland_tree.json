@@ -1,0 +1,816 @@
+{
+    "label": "Finland",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Helsinki",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "60°10′15″N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "24°56′15″E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "60.17083°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "24.93750°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "60.17083;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "24.93750",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Finnish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Swedish",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognized national languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sámi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Karelian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Finnish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kalo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Finnish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sign",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Language",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Finland-Swedish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sign",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Language",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2024)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "88.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Finns",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "11.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2024)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "64.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "62.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lutheranism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Eastern",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Orthodoxy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "34.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Finnish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Finn",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Alexander",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Stubb",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Petteri",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Orpo",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Speaker of the Parliament",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Jussi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Halla-aho",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Establishment of Grand Duchy of Finland",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "29",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1809",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(from",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sweden)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Declaration of independence",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1917",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Constitution established",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "17",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1919",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$303.95",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "46th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "9.71",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(2015)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "5,635,971",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "18.4/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(47.7/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "210th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$54,160",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "19th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "26.6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "low",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.948",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Euro",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "€",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EUR",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EET",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EEST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "dd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mm",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "yyyy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+358",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "FI",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".fi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ",",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".ax",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "a",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

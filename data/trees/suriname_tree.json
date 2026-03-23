@@ -1,0 +1,1071 @@
+{
+    "label": "Suriname",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Paramaribo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5°50′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "55°10′W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.833°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "55.167°W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.833;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-55.167",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Dutch",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognised regional languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "indigenous",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "languages",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Akurio",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arawak-Lokono",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Carib-Kari'nja",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sikiana-Kashuyana",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tiro-Tiriyó",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Waiwai",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Warao",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Wayana",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lingua franca",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sranan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tongo",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Other languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "and",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "languages",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sarnámi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hindustáni",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Surinamese-Javanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ndyuka",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Saramaccan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Matawai",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Aluku",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Paramaccan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kwinti",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chinese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lebanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "French",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Brazilian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Portuguese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Spanish",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2012)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "42.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Asian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Surinamese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "27.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hindustani",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Javanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chinese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "37.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Afro-Surinamese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "21.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Maroon",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Creole",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Multiracial",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Indigenous",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "European",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2012)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "48.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26.75",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Protestantism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "21.65%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Roman",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholicism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "22.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hinduism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "17.97%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sanātanī",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.08%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arya",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Samaj",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.23%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hindu",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.91%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sunni",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.61%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ahmadiyya",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.34%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Muslim",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Winti",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kejawèn",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.03%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Judaism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.52%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.04%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Not",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "stated",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.11%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Don't",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "know",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.85%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Surinamese",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "assembly-independent",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Jennifer",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Geerlings-Simons",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Gregory",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rusland",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "National Assembly Chairman",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Ashwin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Adhin",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "High Court of Justice President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Iwan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rasoelbaks",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(acting)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "National",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Constituent country within the Kingdom of the Netherlands",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "15",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1954",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Independence from the Kingdom of the Netherlands",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "25",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "November",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1975",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$4.506",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "173rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1.1",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2022 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "632,638",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "170th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "3.9/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(10.1/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "231st",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$6,858",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "106th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.722",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "114th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Surinamese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "dollar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "SRD",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-03:00",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "SRT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "dd/mm/yyyy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+597",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "SR",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".sr",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

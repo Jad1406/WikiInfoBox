@@ -1,0 +1,652 @@
+{
+    "label": "Kiribati",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Tarawa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1°28′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "173°2′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.467°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "173.033°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.467;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "173.033",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Gilbertese",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2020 census)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "95.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Gilbertese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2020 census)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "96.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "58.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Church",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "21.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Uniting",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Church",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "16.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bahá'í",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Faith",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "none",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "I-Kiribati",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "with",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "an",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "executive",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "president",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Taneti",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Maamau",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice-President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Teuea",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Toatu",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Speaker of the House of Assembly",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Willie",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tokataake",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Granted",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1979",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Treaty of Tarawa",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "20",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "September",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1979",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$248",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "million",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "116,545",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "192nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "119,438",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "149.64/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(387.6/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2023",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$1,989",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2023",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2019)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "27.8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "low",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.644",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "140th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Australian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "dollar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "($)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "AUD",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ",",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+13",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ",",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+14",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+686",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "KI",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".ki",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

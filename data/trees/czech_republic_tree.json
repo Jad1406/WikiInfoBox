@@ -1,0 +1,894 @@
+{
+    "label": "Czech Republic",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Prague",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "50°05′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "14°28′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "50.083°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "14.467°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "50.083;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "14.467",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Czech",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Officially recognized minority languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Belarusian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bulgarian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Croatian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "German",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Greek",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hungarian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Polish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Romani",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Russian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rusyn",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Serbian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Slovak",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ukrainian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Vietnamese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "As",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2022",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "89%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Czechs",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Moravians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Slovaks",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ukrainians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "two",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "nationalities",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "56.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "11.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholicism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "30.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "unanswered",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Czech",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Petr",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Pavel",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Andrej",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Babiš",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Senate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Chamber",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Deputies",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Duchy of Bohemia",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "c.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "870",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Kingdom of Bohemia",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1198",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Czechoslovakia",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "28",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1918",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Czech Republic",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1993",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$342.992",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "47th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2.16",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(as",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2022)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "10,900,555",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "85th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2021 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "10,524,167",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "133/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(344.5/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "91st",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2024",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$31,365",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "38th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2024",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "24.4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "low",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.915",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "29th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Czech",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "koruna",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CZK",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CET",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CEST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "d.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "m.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "yyyy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+420",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "CZ",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".cz",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

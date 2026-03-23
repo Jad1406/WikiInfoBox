@@ -1,0 +1,314 @@
+{
+    "label": "The Bahamas",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Nassau 25°04′41″N 77°20′19″W ﻿ / ﻿ 25.07806°N 77.33861°W ﻿ / 25.07806; -77.33861",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "English",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "90.6% African 4.7% White 2.1% mixed 1.9% other 0.7% unspecified",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "93.0% Christianity 75.1% Protestantism 17.9% other Christian 4.5% no religion 1.9% folk religions 0.6% other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Bahamian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Unitary parliamentary constitutional monarchy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Monarch",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Charles III",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Governor-General",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Dame Cynthia A. Pratt",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Philip Davis",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Senate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "House of Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Realm",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "10 July 1973",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "$14.390 billion ( 146th )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "28%",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2023 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "412,628",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "25.21/km 2 (65.3/sq mi) ( 181st )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "2024 estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "$35,257 ( 29th )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "2024 estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "0.820 very high ( 66th )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Bahamian dollar (BSD)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "UTC −05:00 ( EST )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "UTC −04:00 ( EDT )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "dd.mm.yyyy ( CE )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "+1",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "BS",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": ".bs",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,987 @@
+{
+    "label": "Brazil",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Brasília",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15°47′S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "47°52′W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15.783°S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "47.867°W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-15.783;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-47.867",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "São",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Paulo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "23°33′S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "46°38′W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "23.550°S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "46.633°W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-23.550;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-46.633",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official language and national language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Portuguese",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognized regional languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "See",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "regional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "official",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "languages",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "45.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Pardo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "43.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "White",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Black",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Indigenous",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "East",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Asian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "83.60%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "56.75%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholicism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26.85%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Protestantism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.28%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.84%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Spiritism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.05%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Afro-Brazilian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religions",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.07%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.17%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "not",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "stated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Brazilian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Federal",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Luiz",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Inácio",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lula",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "da",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Silva",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Geraldo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Alckmin",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President of the Chamber of Deputies",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Hugo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Motta",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President of the Federal Senate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Davi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Alcolumbre",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President of the Supreme Federal Court",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Edson",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Fachin",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "National",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Congress",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Federal",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Senate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Chamber",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Deputies",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Declaration",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "7",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "September",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1822",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognition",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "29",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "August",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1825",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Republic",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "15",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "November",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1889",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "5",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1988",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$2.292",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "trillion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.65",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "213,421,037",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2022 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "203,080,756",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "23.8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(61.6/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "193rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2026",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$10,709",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "84th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2026",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "51.6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.786",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "84th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Real",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(R$)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BRL",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "−02:00",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "to",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "−05:00",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "dd/mm/yyyy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CE",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+55",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "BR",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".br",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

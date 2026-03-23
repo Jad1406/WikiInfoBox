@@ -1,0 +1,679 @@
+{
+    "label": "Marshall Islands",
+    "value": null,
+    "children": [
+        {
+            "label": "Status",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UN",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "member",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "state",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "a",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Compact",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Free",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Association",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "with",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "the",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "United",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "States",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Majuro",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7°7′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "171°4′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.117°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "171.067°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.117;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "171.067",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Marshallese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2021 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "95.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Marshallese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2026 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "96.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "79.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Protestantism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholicism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Marshallese",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "with",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "an",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "executive",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "president",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Hilda",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Heine",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Speaker",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Brenson",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "S.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Wase",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Minister in Assistance to the President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Bremity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lakjohn",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Nitijela",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Self-government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1,",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1979",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Compact of Free Association",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "21,",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1986",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$220",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "million",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Negligible",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2021 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "42,418",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "233/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(603.5/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "47th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2019",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$3,866",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2019",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.733",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "108th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "United",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "States",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "dollar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sovereign",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(MHT)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Not",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "observed",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "MM/DD/YYYY",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+692",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "MH",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".mh",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,658 @@
+{
+    "label": "Sweden",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Stockholm",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "59°21′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "18°4′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "59.350°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "18.067°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "59.350;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "18.067",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Swedish",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "National minority languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sámi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Finnish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Meänkieli",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Romani",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Yiddish",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Swedish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Swede",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "constitutional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "monarchy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Monarch",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Carl",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "XVI",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Gustaf",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Riksdag Speaker",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Andreas",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Norlén",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Ulf",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kristersson",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Riksdag",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "A unified Swedish kingdom established",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "By",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "the",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "late",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "century",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Part of the Kalmar Union",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "17",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "June",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1397",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "–",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "June",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1523",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Swedish Empire",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1611–1721",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$620.30",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "24th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "8.97",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(2022)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "October 2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "10,610,485",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "90th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "25/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(64.7/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "198th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$58,100",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "14th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "27.6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "low",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.959",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Swedish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "krona",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "SEK",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CET",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CEST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+46",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "SE",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".se",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1016 @@
+{
+    "label": "United Kingdom",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "London",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "51°30′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0°7′W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "51.500°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.117°W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "51.500;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-0.117",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "National language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Regional and minority languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Scots",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ulster",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Scots",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Welsh",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Cornish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Scottish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Gaelic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Irish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "British",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sign",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Language",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups ( 2021/2022 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "83.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "White",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "8.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Asian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Black",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mixed",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2021/2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "46.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "37.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hinduism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sikhism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Buddhism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Judaism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "not",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "stated",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "British",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Briton",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Brit",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(colloquial)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "constitutional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "monarchy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Monarch",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Charles",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "III",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Keir",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Starmer",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lords",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Commons",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Laws in Wales Acts",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1535",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "and",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1542",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Union of the Crowns",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "24",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1603",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Treaty of Union",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "22",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1706",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Acts of Union of England and Scotland",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1707",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Acts of Union of Great Britain and Ireland",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1801",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Irish Free State Constitution Act",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1922",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$3.959",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "trillion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Land",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "242,741",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(93,723",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "69,281,437",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "20th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2021 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "66,940,559",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "285/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(738.1/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "48th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$56,661",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "21st",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "35.4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.946",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Pound",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "sterling",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "£",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "GBP",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "GMT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "dd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mm",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "yyyy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "AD",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+44",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "GB",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".uk",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

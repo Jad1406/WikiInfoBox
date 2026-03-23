@@ -1,0 +1,950 @@
+{
+    "label": "Indonesia",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Jakarta",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6°10′S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "106°49′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.167°S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "106.817°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-6.167;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "106.817",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Indonesian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Indigenous languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "718",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "languages",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Writing system",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Latin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(predominantly)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Regional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Balinese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Batak",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Javanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Jawi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Pegon",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lontara",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Makasar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sundanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ulu",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2010)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "40.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Javanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sundanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Malay",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Batak",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Madurese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "34.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "600+",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "ethnic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "groups",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2024)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "87.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10.45%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.38%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Protestantism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.07%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholicism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hinduism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Buddhism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ",",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Folk",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ",",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Confucianism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ",",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "and",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Indonesian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Prabowo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Subianto",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Gibran",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rakabuming",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Raka",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "House Speaker",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Puan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Maharani",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Supreme Court",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sunarto",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Constitutional Court",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Suhartoyo",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "People's",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Consultative",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(MPR)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Regional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Representative",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Council",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(DPD)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Representatives",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(DPR)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Proclaimed",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "17",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "August",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1945",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognised",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "27",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1949",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$1.430",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "trillion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "17th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "4.85",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "288.315.089",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2020 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "270,203,917",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "143/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(370.4/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "88th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$5,027",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "116th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2024)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "37.9",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.728",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "113th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Indonesian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "rupiah",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(Rp)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "IDR",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+7,",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+8,",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+9",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "WIB,",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "WITA,",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "WIT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "DD/MM/YYYY",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+62",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "ID",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".id",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

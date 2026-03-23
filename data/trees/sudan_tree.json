@@ -1,0 +1,799 @@
+{
+    "label": "Sudan",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Khartoum",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15°38′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "32°32′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15.633°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "32.533°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15.633;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "32.533",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "70%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sudanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arab",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Beja",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Nuba",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Fur",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Egyptian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Nubian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "16.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "97%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sunni",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sudanese",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Federal",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "a",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "military",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "junta",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President of the Transitional Sovereignty Council",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Abdel",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Fattah",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "al-Burhan",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice-President of the Transitional Sovereignty Council",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Malik",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Agar",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Kamil",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Idris",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Transitional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Legislative",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Authority",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Kingdom of Kerma",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2500",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BC",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Kingdom of Kush",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "780",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BC",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Turco-Egyptian Sudan",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1820",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Mahdist State",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1885",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Anglo-Egyptian Condominium",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1899",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Independence",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1956",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Democratic Republic of Sudan",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "25",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1969",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Republic of Sudan (1985–2019)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "April",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1985",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Secession of South Sudan",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "9",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2011",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2019 Draft Constitutional Declaration effective",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "20",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "August",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2019",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$31.510",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "109th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "51,767,437",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "30th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "21.3/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(55.2/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "202nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$624",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "182nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2014)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "34.2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.511",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "low",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "176th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sudanese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "pound",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "SDG",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CAT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+249",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "SD",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".sd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".السودان",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

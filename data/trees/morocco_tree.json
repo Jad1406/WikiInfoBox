@@ -1,0 +1,914 @@
+{
+    "label": "Morocco",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Rabat",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "34°02′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6°51′W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "34.033°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.850°W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "34.033;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-6.850",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Casablanca",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "33°32′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7°35′W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "33.533°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.583°W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "33.533;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-7.583",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tamazight",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Spoken languages (2024)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "92.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "91.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Moroccan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hassaniya",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Arabic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "24.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Berber",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "languages",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "14.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tashelhit",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tamazight",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tarifit",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Foreign languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "French",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Spanish",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "See",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ethnic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "groups",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "99.68%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "official",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "99.23%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sunni",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.45%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Shia",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Others",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.13%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Agnostics",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.10%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Baháʼís",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.09%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.01%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Jews",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Moroccan",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "semi-constitutional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "monarchy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "King",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Mohammed",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "VI",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Aziz",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Akhannouch",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Councillors",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Representatives",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Idrisid dynasty",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "788",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "' Alawi dynasty (current dynasty)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1631",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "French protectorate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "30",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1912",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Independence",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1956",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$165.840",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "58th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.056",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(250",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "37,493,183",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "38th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "36,828,330",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "79.0/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(204.6/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$4,440",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "123rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2015)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "40.3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.710",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "120th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Moroccan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "dirham",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "MAD",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "UTC+0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(during",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ramadan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+212",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "MA",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".ma",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".المغرب",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

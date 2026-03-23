@@ -1,0 +1,1000 @@
+{
+    "label": "Albania",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Tirana",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41°19′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "19°49′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41.317°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "19.817°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41.317;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "19.817",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Country:",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "20°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "20°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "20",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Albanian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognised minority languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Greek",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Aromanian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Macedonian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2023 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "97.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Albanians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Greeks",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "50.67%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "45.86%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sunni",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.81%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bektashism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "16.02%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "8.39%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholicism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.23%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Orthodoxy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.40%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Protestantism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "17.37%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Irreligion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.83%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Believers",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "without",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.55%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Atheism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15.92%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Undeclared",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Albanian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Bajram",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Begaj",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Edi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rama",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Parliament Speaker",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Niko",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Peleshi",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Kuvendi",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Principality of Arbanon",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1190",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Albanian principalities",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12th–15th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "centuries",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Kingdom of Albania",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "September",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1928",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Principality of Albania",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "29",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1913",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "League of Lezhë",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "March",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1444",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Pashalik of Scutari / Janina / Berat",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1757/1787",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "League of Prizren",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "10",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "June",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1878",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Independent Albania",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "28",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "November",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1912",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "1st Republic of Albania",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "31",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1925",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2nd Republic of Albania",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "10",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1946",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "3rd Republic of Albania",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "28",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1976",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "4th Republic of Albania",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "29",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "April",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1991",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "28",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "November",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1998",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$32.410",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "125th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "4.7",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2023 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2,402,113",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "142nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "83.6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(216.5/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2026",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$12,150",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "79th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2026",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "29.4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "low",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.810",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "71st",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Lek",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "ALL",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CET",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CEST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+355",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "AL",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".al",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

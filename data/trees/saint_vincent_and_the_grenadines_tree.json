@@ -1,0 +1,739 @@
+{
+    "label": "Saint Vincent and the Grenadines",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Kingstown",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13°10′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "61°14′W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.167°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "61.233°W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.167;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-61.233",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vernacular language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Vincentian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Creole",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "66%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "African",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "19%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mixed",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Indian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "European",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kalinago",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "88.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "70.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Protestantism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "18.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hinduism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Irreligion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rastafari",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Baháʼí",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Faith",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Vincentian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Grenadinian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Saint",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Vincentian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Vincy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(colloquial)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "constitutional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "monarchy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Monarch",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Charles",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "III",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Governor-General",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sir",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Stanley",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "John",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Godwin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Friday",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Associated State",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "27",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1969",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "from the United Kingdom",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "27",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1979",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "negligible",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2022 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "110,872",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "180th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2012 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "109,991",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "307/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(795.1/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2023",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$9,360",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2023",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.798",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "76th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "East",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Caribbean",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "dollar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "XCD",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "AST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "mm/dd/yyyy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+1",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "VC",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".vc",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

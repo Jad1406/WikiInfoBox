@@ -1,0 +1,358 @@
+{
+    "label": "Danish Realm",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Copenhagen",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Danish ; locally: Faroese Greenlandic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognised regional languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "German",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Danish ; locally: Greenlander Faroe Islander",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Constituent territories (non‑sovereign parts)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Denmark (main) and separate parts: Faroe Islands Greenland",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Unitary parliamentary constitutional monarchy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Monarch",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Frederik X",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Mette Frederiksen",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister of the Faroe Islands",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Aksel V. Johannesen",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister of Greenland",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Jens Frederik Nielsen",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Folketing , with some authority devolved to Løgting ( Faroe Islands ) and Inatsisartut ( Greenland )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Unification",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "c. 965",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Faroese home rule",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "24 March 1948",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Greenlandic home rule",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "1 May 1979",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Faroese takeover act",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "29 July 2005",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Greenlandic self rule",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "21 June 2009",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Denmark",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "5,941,388",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Faroe Islands",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "1,396 km 2 (538.999 sq mi)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Greenland",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "2,166,086 km 2 (836,330 sq mi)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Q2 2023 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "6,049,579 ( 112th )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Greenland and Faroe Islands",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "108,191",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "2022 estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "$418.659 billion",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "$69,205",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "2019-2024 estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "0.948 very high",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Danish krone ( DKK ) Faroese króna",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "List UTC +1 ( CET ) (Denmark) UTC ( WET ) (Faroe Islands) UTC-4 to 0 ( AST , WGT , EGT , GMT ) (Greenland)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "List UTC+2 ( CEST ) (Denmark) UTC+1 ( WEST ) (Faroe Islands) UTC-3 to 0 ( ADT , WGST , EGST , GMT) (Greenland)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "3 codes +45 ( Denmark ) +298 ( Faroe Islands ) +299 ( Greenland )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "DK",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "3 TLDs .dk (Denmark) .fo (Faroe Islands) .gl (Greenland)",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

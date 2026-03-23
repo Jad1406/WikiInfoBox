@@ -1,0 +1,732 @@
+{
+    "label": "North Korea",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Pyongyang",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39°2′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "125°45′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39.033°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "125.750°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39.033;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "125.750",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Korean",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Munhwaŏ",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official script",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Chosŏn'gŭl",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "73%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chondoism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Shamanism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Buddhism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "North",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Korean",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Korean",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "communist",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "state",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "WPK General Secretary and SAC President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Kim",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Jong",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Un",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Premier",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Pak",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Thae-song",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "SPA Standing Committee Chairman",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Jo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Yong-won",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "SPA Chairman",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Jo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Yong-won",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Supreme",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "People's",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Surrender of Japan",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "September",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1945",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Soviet administration north of the 38th parallel",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1945",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "1st provisional government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "February",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1946",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "DPRK established",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "10",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1948",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "27",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1972",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$32.036",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.11",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "26,298,666",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "54th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2008 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "24,052,231",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "212/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(549.1/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "68th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2023",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$1,261",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2024",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "16.6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "low",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Korean",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "People's",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "won",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(₩)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "KPW",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+09:00",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "PYT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "yy,",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "yyyy년",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mm월",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "dd일",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "yy,",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "yyyy/mm/dd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "AD",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+850",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "KP",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".kp",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

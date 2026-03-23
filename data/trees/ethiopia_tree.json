@@ -1,0 +1,992 @@
+{
+    "label": "Ethiopia",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Addis",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ababa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9°1′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "38°45′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.017°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "38.750°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.017;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "38.750",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Afar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Amharic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Oromo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Somali",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tigrinya",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Regional languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Harari",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sidama",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Languages",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ethiopia",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2007 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "34.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Oromo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "26.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Amhara",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Somali",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tigrayan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sidama",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Gurage",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Welayta",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hadiya",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Afar",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Gamo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2016 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "67.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "43.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ethiopian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Orthodoxy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "22.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "P'ent'ay",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "31.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "traditional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "faiths",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "none",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Ethiopian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Federal",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "an",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "authoritarian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "government",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Taye",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Atske",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Selassie",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Abiy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ahmed",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Deputy Prime Ministers",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Temesgen",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tiruneh",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Adem",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Farah",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Chief Justice of the Federal Supreme Court",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Tewodros",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mihret",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Federal",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Federation",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "House",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Peoples'",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Representatives",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethiopian Empire",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1270",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Zemene Mesafint",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "7",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1769",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Reunification",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "11",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "February",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1855",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Centralisation",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1904",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Occupied and annexed into Italian East Africa",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "9",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1936",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Re-establishment of independence",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "31",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1942",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$145.03",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "59th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.7",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "135,500,000",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2007 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "73,750,932",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "92.7/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(240.1/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "123rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2024",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$1,350",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "159th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2024",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2015)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "35.0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.492",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "low",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "176th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Birr",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "ETB",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "EAT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "dd/mm/yyyy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+251",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "ET",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".et",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

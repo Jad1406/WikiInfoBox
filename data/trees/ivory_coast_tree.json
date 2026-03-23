@@ -1,0 +1,369 @@
+{
+    "label": "Ivory Coast",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Yamoussoukro 6°51′N 5°18′W ﻿ / ﻿ 6.850°N 5.300°W ﻿ / 6.850; -5.300",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Abidjan",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "French",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vernacular languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "English French Arabic Bété Dyula Baoulé Abron Agni Senoufo others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2021 census)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "78.0% Ivorian 38.0% Akan 22.0% Northern Mande 22.0% Voltaiques/Gur 9.1% Kru 8.6% Southern Mande 0.3% Naturalized Ivorian 22.0% non-Ivorian a",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2021 census)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "42.5% Islam 39.8% Christianity 12.6% no religion 2.2% traditional faiths 2.2% unanswered 0.7% other religions",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Ivorian Ivory Coasters",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Unitary presidential republic under an authoritarian regime",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Alassane Ouattara",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice President",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Tiémoko Meyliet Koné",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Robert Beugré Mambé",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Deputy/Vice-Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Téné Birahima Ouattara",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Parliament of Ivory Coast",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Upper house",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "Senate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Lower house",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "National Assembly",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Republic established",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "4 December 1958",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Independence from France",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "7 August 1960",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "$79.430 billion ( 84th )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "1.4",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "July 2024 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "31,500,000 ( 49th )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "December 2021 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "29,389,150",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "97.7/km 2 (253.0/sq mi) ( 139th )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "2023 estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "$2,728 ( 141st )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "2023 estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2021)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "35.3 medium inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "0.582 medium ( 157th )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "West African CFA franc ( XOF )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "UTC ±00:00 ( GMT )",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "dd/mm/yyyy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "+225",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": "CI",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "value",
+                    "value": ".ci",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

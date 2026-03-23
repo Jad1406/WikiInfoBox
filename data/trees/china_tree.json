@@ -1,0 +1,934 @@
+{
+    "label": "China",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Beijing",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39°55′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "116°23′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39.917°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "116.383°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "39.917;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "116.383",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Largest city by municipal population",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Chongqing",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Largest city by urban population",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Shanghai",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Standard",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chinese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(de",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "facto)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official script",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Simplified",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chinese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mainland",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "),",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Traditional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chinese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hong",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kong",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ",",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Macau",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "91.11%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Han",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chinese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.39%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Zhuang",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.84%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Uyghur",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.81%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hui",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.79%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Miao",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.74%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Manchu",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.70%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Yi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.68%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tujia",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.50%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tibetan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.44%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Chinese",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "communist",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "state",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "CCP General Secretary and President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Xi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Jinping",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Premier",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Li",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Qiang",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Congress Chairman",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Zhao",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Leji",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "CPPCC Chairman",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Wang",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Huning",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Han",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Zheng",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "National",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "People's",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Congress",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "First pre-imperial dynasty",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "c.",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2070",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BCE",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "First imperial dynasty",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "221",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BCE",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Establishment of the Republic of China",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1912",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Proclamation of the People's Republic",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1949",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "December",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1982",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$19.399",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "trillion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2.8",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2025 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1,404,890,000",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2nd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "146/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(378.1/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "83rd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$13,806",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "75th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "36.0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.797",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "78th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Renminbi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(元/¥)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CNY",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+86",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(Mainland)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+852",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(Hong",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kong)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+853",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(Macau)",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "CN",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".cn",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".中国",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".中國",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(Mainland)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".hk",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".香港",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(Hong",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kong)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".mo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".澳门",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".澳門",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(Macau)",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

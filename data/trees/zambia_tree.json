@@ -1,0 +1,1224 @@
+{
+    "label": "Zambia",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital and largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Lusaka",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15°25′S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28°17′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "15.417°S",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28.283°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "-15.417;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28.283",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognised regional languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "List",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "28.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bemba",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Nyanja",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "11.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tonga",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tumbuka",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lozi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chewa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Nsenga",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lunda",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kaonde",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lala",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lamba",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Luvale",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mambwe",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lenje",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Namwanga",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bisa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ushi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ila",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mbunda",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ngoni",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Senga",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lungu",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Toka-Leya",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "others",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2010 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "List",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "19.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bemba",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "13.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tonga",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tumbuka",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chewa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lozi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Nsenga",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.0%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ngoni",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lala",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kaonde",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Namwanga",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lunda",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(Northern)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mambwe",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Luvale",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lamba",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ushi",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Bisa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lenje",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.2%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mbunda",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lunda",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(Luapula)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Senga",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ila",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lungu",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tabwa",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Soli",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kunda",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Ngumbo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chishinga",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Chokwe",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Nkoya",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "ethnics",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "major",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "racial",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.4%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "unclassified",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "95.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "official",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "none",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Zambian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Hakainde",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hichilema",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vice-President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Mutale",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Nalumango",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Speaker",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Nelly",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Mutti",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Chief Justice",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Mumba",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Malila",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "National",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Assembly",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Zambia",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Declared",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "24",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "October",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1964",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$29.536",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "113th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2023 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "20,216,029",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "64th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "17.2/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(44.5/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "191st",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2023",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$1,435",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "159th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2023",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2022)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "51.5",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.595",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "154th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Zambian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "kwacha",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "ZMW",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CAT",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Date format",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "dd/mm/yyyy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+260",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "ZM",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".zm",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,890 @@
+{
+    "label": "Liechtenstein",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Vaduz",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Largest municipality",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Schaan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "47°10′00″N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9°30′35″E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "47.16667°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.50972°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "47.16667;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.50972",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "German",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Nationality (2017)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "66.2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Liechtensteiners",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.5",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Swiss",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Austrians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "4.2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Germans",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3.1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Italians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.9",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Portuguese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Turks",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Albanians",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1.0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Spaniards",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2020)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "79.4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "69.6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholicism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "official",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9.6",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "no",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "religion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "5.0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Liechtensteiner",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "parliamentary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "semi-",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "constitutional",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "monarchy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "with",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "elements",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "a",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "direct",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "democracy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Monarch",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Hans-Adam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "II",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Regent and Heir Apparent",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Alois",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Brigitte",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Haas",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Deputy Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sabine",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Monauni",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Landtag",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Union between Vaduz and Schellenberg",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "23",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "January",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1719",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Treaty of Pressburg",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "12",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "July",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1806",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Separation from German Confederation",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "23",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "August",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1866",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$8.288",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "155th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2.7",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2023 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "41,232",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "189th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "249/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(644.9/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "56th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2024",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$207,974",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2023",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.938",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "very",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "17th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Swiss",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "franc",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CHF",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+01:00",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CET",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Summer ( DST )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+02:00",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CEST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+423",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "LI",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".li",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

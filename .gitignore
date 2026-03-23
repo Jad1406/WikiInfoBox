@@ -13,19 +13,6 @@ dist/
 build/
 *.egg
 
-# Collected data (large, generated at runtime)
-data/raw_html/
-data/json/
-data/cleaned_json/
-data/trees/
-
-# Generated outputs
-outputs/diffs/
-outputs/edit_scripts/
-outputs/patched/
-outputs/reconstructed_infobox/
-outputs/dataset_build_summary.json
-
 # IDE / OS
 .vscode/
 .idea/

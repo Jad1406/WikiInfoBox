@@ -1,0 +1,923 @@
+{
+    "label": "Sri Lanka",
+    "value": null,
+    "children": [
+        {
+            "label": "Capital",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sri",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Jayawardenepura",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kotte",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(legislative)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Colombo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(executive",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "and",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "judicial)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6°56′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "79°52′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.933°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "79.867°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.933;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "79.867",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Largest city",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Colombo",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages and recognised national languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sinhala",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tamil",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Recognised language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "English",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Ethnic groups (2024 )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "74.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sinhalese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sri",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lankan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tamils",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10.5%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Sri",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lankan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Moors",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Indian",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Tamils",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.3%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion (2024)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "69.8%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Buddhism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "official",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12.6%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Hinduism",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "10.7%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Islam",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6.9%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Christianity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "0.1%",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "other/none",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonym",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sri",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lankan",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "semi-presidential",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "republic",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Anura",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kumara",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Dissanayake",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prime Minister",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Harini",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Amarasuriya",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Speaker of the Parliament",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Jagath",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Wickramaratne",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Chief Justice",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Padman",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Surasena",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Legislature",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Parliament",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Sinhala Kingdom established",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "543",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BCE",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Anuradhapura period",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "377",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "BCE",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "–",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1017",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "CE",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Polonnaruwa period",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1017–1232",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Transitional period",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1232–1592",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Kandyan period",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1592–1815",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "British Ceylon period",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1815–1948",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Independence",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "February",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1948",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Republic",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "22",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "May",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1972",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Current constitution",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "7",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "September",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1978",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Total",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$98.9",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "billion",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "71st",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Water (%)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "4.4",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2026 estimate",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "23,300,000",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "60th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "2024 census",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "21,781,800",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Density",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "337.7/km",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(874.6/sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi)",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "36th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP ( PPP )",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Per capita",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "$4,516",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "120th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "GDP (nominal)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "2025",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "estimate",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Gini (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "39.8",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "medium",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "inequality",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "HDI (2023)",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "0.776",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "high",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "89th",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Currency",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Sri",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lankan",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "rupee",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rs",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "LKR",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Time zone",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "UTC",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "+5:30",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "SLST",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Calling code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "+94",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "ISO 3166 code",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "LK",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Internet TLD",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": ".lk",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".ලංකා",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ".இலங்கை",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

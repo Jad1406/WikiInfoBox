@@ -1,0 +1,759 @@
+{
+    "label": "Vatican City",
+    "value": null,
+    "children": [
+        {
+            "label": "Ecclesiastical jurisdiction",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Diocese",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rome",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Worldwide",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41°54.2′N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12°27.2′E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41.9033°N",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12.4533°E",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "﻿",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "/",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "41.9033;",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "12.4533",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Official languages",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Latin",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Working language",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Italian",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Religion",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Catholic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Church",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Demonyms",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Papal",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Pontifical",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Vatican",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Type",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Apostolic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Theocracy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Government",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Unitary",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "theocratic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Catholic",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "elective",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "absolute",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "monarchy",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Pope",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Leo",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "XIV",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Cardinal Secretary of State",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Pietro",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Parolin",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Camerlengo of the Holy Roman Church",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Kevin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Farrell",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "President of the Governorate of Vatican City",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Raffaella",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Petrini",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Apostolic see",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1st",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "century",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "by",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Saint",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Peter",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(\"",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Prince",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "the",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Apostles",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "\")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Papal primacy",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "Early",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Church",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "–",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Antiquity",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Canon",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "law",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ";",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "legal",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "history",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Donation of Sutri",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "728",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(territory",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "in",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Duchy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rome",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "by",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lombard",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "King",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Liutprand",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Donation of Pepin",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "756",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "sovereignty",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "in",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Duchy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Rome",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "reaffirmed",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "by",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Frankish",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "King",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Pepin",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Papal States",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "756–1870",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1075:",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Dictatus",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "papae",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1177:",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Treaty",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Venice",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(sovereignty",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "reaffirmed",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "by",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Emperor",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Frederick",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "I",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "the",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Holy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Roman",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Empire",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Prisoner in the Vatican",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1870–1929",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "control",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "the",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "area",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "under",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "the",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Kingdom",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Italy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": ")",
+                    "children": []
+                }
+            ]
+        },
+        {
+            "label": "Vatican City",
+            "value": null,
+            "children": [
+                {
+                    "label": "token",
+                    "value": "1929–",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "(",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Lateran",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Treaty",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "with",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Italy",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "creates",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "the",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "modern",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "state",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "of",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "Vatican",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "City)",
+                    "children": []
+                }
+            ]
+        }
+    ]
+}

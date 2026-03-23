@@ -1,0 +1,142 @@
+{
+    "ted_distance": 155,
+    "similarity": 0.5317,
+    "common_fields": [
+        "Calling code",
+        "Capital and largest city",
+        "Currency",
+        "Demonym",
+        "Density",
+        "Ethnic groups (2021)",
+        "GDP ( PPP )",
+        "GDP (nominal)",
+        "Government",
+        "ISO 3166 code",
+        "Internet TLD",
+        "Legislature",
+        "Official languages",
+        "Per capita",
+        "President",
+        "Time zone",
+        "Total",
+        "Water (%)"
+    ],
+    "only_in_lebanon": [
+        "2024 estimate",
+        "Constitution",
+        "Double Qaim-Maqamate of Mount Lebanon",
+        "Emirate of Mount Lebanon",
+        "French mandate ended",
+        "Gini (2011)",
+        "Greater Lebanon",
+        "HDI (2023)",
+        "Independence declared",
+        "Israeli troops withdrawn",
+        "Local vernacular",
+        "Mount Lebanon Mutasarrifate",
+        "Prime Minister",
+        "Recognised minority language",
+        "Religion (2024)",
+        "Speaker of the Parliament",
+        "Summer ( DST )",
+        "Syrian troops withdrawn",
+        "Withdrawal of French forces"
+    ],
+    "only_in_syria": [
+        "2025 estimate",
+        "Arab Kingdom of Syria",
+        "Ba'athist Syria",
+        "Current provisional government established",
+        "Date format",
+        "End of the French mandate",
+        "First Syrian Republic",
+        "Gini (2022)",
+        "Part of the United Arab Republic",
+        "Recognized national languages",
+        "Religion (2020)",
+        "Spoken languages",
+        "State of Syria under French mandate"
+    ],
+    "different_values": [
+        {
+            "field": "Calling code",
+            "Lebanon": "+961",
+            "Syria": "+963"
+        },
+        {
+            "field": "Capital and largest city",
+            "Lebanon": "Beirut 33°54′N 35°32′E ﻿ / ﻿ 33.900°N 35.533°E ﻿ / 33.900; 35.533",
+            "Syria": "Damascus 33°30′N 36°18′E ﻿ / ﻿ 33.500°N 36.300°E ﻿ / 33.500; 36.300"
+        },
+        {
+            "field": "Currency",
+            "Lebanon": "Lebanese pound ( LBP )",
+            "Syria": "Syrian pound ( SYP/LS )"
+        },
+        {
+            "field": "Demonym",
+            "Lebanon": "Lebanese",
+            "Syria": "Syrian"
+        },
+        {
+            "field": "Density",
+            "Lebanon": "513/km 2 (1,328.7/sq mi)",
+            "Syria": "118.3/km 2 (306.4/sq mi) ( 70th )"
+        },
+        {
+            "field": "Ethnic groups (2021)",
+            "Lebanon": "95% Arab 4% Armenian 1% others",
+            "Syria": "80–90% Arabs 9–10% Kurds 1–10% others"
+        },
+        {
+            "field": "GDP ( PPP )",
+            "Lebanon": "2022 estimate",
+            "Syria": "2021 estimate"
+        },
+        {
+            "field": "Government",
+            "Lebanon": "Unitary parliamentary republic under confessionalism",
+            "Syria": "Unitary presidential republic under a provisional government"
+        },
+        {
+            "field": "ISO 3166 code",
+            "Lebanon": "LB",
+            "Syria": "SY"
+        },
+        {
+            "field": "Internet TLD",
+            "Lebanon": ".lb .لبنان",
+            "Syria": ".sy سوريا."
+        },
+        {
+            "field": "Legislature",
+            "Lebanon": "Parliament",
+            "Syria": "People's Assembly"
+        },
+        {
+            "field": "Per capita",
+            "Lebanon": "$3,283 ( 133rd )",
+            "Syria": "$800"
+        },
+        {
+            "field": "President",
+            "Lebanon": "Joseph Aoun",
+            "Syria": "Ahmed al-Sharaa"
+        },
+        {
+            "field": "Time zone",
+            "Lebanon": "UTC +2 ( EET )",
+            "Syria": "UTC +03:00 ( AST )"
+        },
+        {
+            "field": "Total",
+            "Lebanon": "$21.780 billion ( 103rd )",
+            "Syria": "$9.8 billion"
+        },
+        {
+            "field": "Water (%)",
+            "Lebanon": "1.8",
+            "Syria": "1.1"
+        }
+    ]
+}

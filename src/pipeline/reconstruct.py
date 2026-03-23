@@ -23,8 +23,13 @@ def tree_to_infobox_text(tree_dict):
         value = ""
 
         children = child.get("children", [])
-        if children and children[0].get("label") == "value":
-            value = children[0].get("value", "")
+        if children:
+            first = children[0].get("label")
+            if first == "value":
+                value = children[0].get("value") or ""
+            elif first == "token":
+                # Re-join all token values into the original text
+                value = " ".join(c.get("value", "") for c in children if c.get("label") == "token")
 
         lines.append(f"| {field} = {value}")
 

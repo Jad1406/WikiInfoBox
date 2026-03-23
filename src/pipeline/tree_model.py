@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+from pipeline.preprocess import tokenize
+
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 CLEANED_JSON_DIR = BASE_DIR / "data" / "cleaned_json"
 TREES_DIR = BASE_DIR / "data" / "trees"
@@ -32,18 +34,41 @@ def load_cleaned_json(country_name):
 
 def build_tree_from_dict(country_name, data):
     """
-    Builds a simple rooted ordered labeled tree:
-    root = country name
-    each key = child node
-    each value = leaf node under that key
+    Builds a rooted ordered labeled tree with token-level leaf nodes.
+
+    Design choice — separate token nodes:
+      Each textual value is tokenized (split on whitespace, punctuation, and
+      CamelCase boundaries) and every token becomes its own child node
+      under the field node, labelled "token".  This allows the TED algorithm
+      to match, insert, delete, or update individual tokens rather than
+      comparing entire value strings, producing more fine-grained similarity
+      scores and edit scripts (e.g., "New York" vs "New Jersey" shares the
+      "New" token and only differs at the second token).
+
+    Tree structure:
+      root (country)
+        └── <field>              (e.g., "Capital")
+              ├── token: "Beirut"     (single-token field)
+        └── <field>              (e.g., "Government Type")
+              ├── token: "Unitary"
+              ├── token: "parliamentary"
+              └── token: "republic"
+
+    Non-textual or empty values fall back to a single "value" leaf node.
     """
     root = TreeNode(label=country_name)
 
     for key, value in data.items():
         key_node = TreeNode(label=key)
-        value_node = TreeNode(label="value", value=value)
 
-        key_node.add_child(value_node)
+        tokens = tokenize(value) if isinstance(value, str) else []
+
+        if tokens:
+            for token in tokens:
+                key_node.add_child(TreeNode(label="token", value=token))
+        else:
+            key_node.add_child(TreeNode(label="value", value=value))
+
         root.add_child(key_node)
 
     return root

@@ -29,8 +29,10 @@ def build_ld_pairs(root):
     def traverse(node, depth):
         label = node.get("label")
         value = node.get("value")
-        # Leaf content nodes use their text content as the label
-        effective_label = value if (label == "value" and value is not None) else label
+        # Leaf content nodes (both "value" and "token" labels) use their
+        # stored text as the LD-pair label so individual tokens appear as
+        # proper labeled nodes in the sequence.
+        effective_label = value if (label in ("value", "token") and value is not None) else label
         ld_pairs.append({
             "label": effective_label,
             "depth": depth

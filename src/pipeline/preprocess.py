@@ -42,6 +42,34 @@ def clean_key(key):
     return key
 
 
+def tokenize(text):
+    """
+    Tokenizes a text string by splitting on whitespace.
+
+    Design choice — whitespace splitting only:
+      Wikipedia infobox values are human-written natural language where word
+      boundaries are already marked by spaces.  Splitting further on punctuation
+      or CamelCase boundaries would shatter atomic values like coordinates
+      ("33°50′N" → ["33", "50", "N"]), currency figures ("$1,234" → ["1", "234"]),
+      and place names ("São Paulo" → ["S", "o", "Paulo"]) into meaningless
+      fragments, producing false token-level matches during TED comparison.
+      Whitespace splitting preserves these values as single tokens while still
+      decomposing multi-word values (e.g., "parliamentary republic" → two tokens).
+
+    Example:
+      "I like data processing"  → ["I", "like", "data", "processing"]
+      "Lebanese Republic"       → ["Lebanese", "Republic"]
+      "33°50′N"                 → ["33°50′N"]   (kept intact)
+
+    Stop-word removal and stemming are intentionally omitted per project requirements.
+    Returns a list of non-empty token strings; returns [] for non-string or blank input.
+    """
+    if not isinstance(text, str) or not text.strip():
+        return []
+
+    return text.split()
+
+
 def clean_infobox_data(data):
     """
     Cleans all keys and values in the infobox dictionary.

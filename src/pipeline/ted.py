@@ -283,13 +283,24 @@ def compute_similarity(distance, tree1, tree2):
 
 
 def extract_field_map(tree_dict):
+    """
+    Builds {field_name: value_string} from a tree dict.
+    Handles both legacy "value" leaf nodes and current "token" leaf nodes;
+    token nodes are joined back into a single string so values can be compared.
+    """
     field_map = {}
     for child in tree_dict.get("children", []):
         field_name = child.get("label")
         value = None
         children = child.get("children", [])
-        if children and children[0].get("label") == "value":
-            value = children[0].get("value")
+        if children:
+            first_label = children[0].get("label")
+            if first_label == "value":
+                value = children[0].get("value")
+            elif first_label == "token":
+                value = " ".join(
+                    c.get("value", "") for c in children if c.get("label") == "token"
+                )
         field_map[field_name] = value
     return field_map
 

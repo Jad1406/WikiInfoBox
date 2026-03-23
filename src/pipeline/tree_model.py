@@ -37,8 +37,8 @@ def build_tree_from_dict(country_name, data):
     Builds a rooted ordered labeled tree with token-level leaf nodes.
 
     Design choice — separate token nodes:
-      Each textual value is tokenized (split on whitespace, punctuation, and
-      CamelCase boundaries) and every token becomes its own child node
+      Each textual value is tokenized (split on whitespace) and every token
+      becomes its own child node
       under the field node, labelled "token".  This allows the TED algorithm
       to match, insert, delete, or update individual tokens rather than
       comparing entire value strings, producing more fine-grained similarity

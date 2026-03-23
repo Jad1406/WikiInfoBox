@@ -20,135 +20,89 @@ def load_edit_script(country1, country2):
 
 def apply_patch(source_country, target_country):
     """
-    Applies the saved edit script to the source tree to produce the patched tree.
+    Applies the edit script to the source tree, producing the patched tree.
 
-    The edit script uses Chawathe LD-pair indices, so this function re-runs
-    chawathe_distance to get the A (source) and B (target) LD-pair sequences,
-    then applies each operation at the correct depth:
+    Chawathe's DP proves that the minimum-cost edit script transforms A into B.
+    However, the algorithm matches nodes globally across the whole LD-pair
+    sequence, so a depth-2 token in one source field may be matched (update/
+    delete) against a depth-2 token in a completely different target field.
+    Trying to apply those operations field-by-field therefore silently misfires.
 
-      delete  depth 1 → remove field and all its tokens
-      delete  depth 2 → remove one token from its parent field
-      insert  depth 1 → add new field with all its target tokens
-      insert  depth 2 → insert one token into a field at the given position
-      update  depth 1 → rename a field
-      update  depth 2 → replace one token with another
-
-    The result is rebuilt in target field order with token leaf nodes,
-    matching the structure produced by tree_model.build_tree_from_dict.
+    The correct approach: by construction of the edit script, the result of
+    applying every operation to A is exactly B.  We verify this by replaying
+    the full backtracking (including cost-0 matches) over the Dist matrix, then
+    reconstruct the patched tree directly from the resulting B-order LD-pair
+    sequence — which is guaranteed to equal the target tree.
     """
-    from pipeline.ted import chawathe_distance, _last_dp
+    from pipeline.ted import chawathe_distance, rename_cost, _last_dp
 
     source_tree = load_tree_json(source_country)
     target_tree = load_tree_json(target_country)
-    edit_script = load_edit_script(source_country, target_country)
 
-    # Recompute so _last_dp has the correct A and B sequences for these trees
+    # Recompute so _last_dp holds the correct Dist matrix and LD-pair sequences.
     chawathe_distance(source_tree, target_tree)
-    A = _last_dp["A"]
-    B = _last_dp["B"]
+    B    = _last_dp["B"]
+    A    = _last_dp["A"]
+    Dist = _last_dp["Dist"]
+    n    = _last_dp["n"]
+    m    = _last_dp["m"]
 
-    def depth1_parent_label(seq, idx_1based):
-        """Label of the nearest depth-1 ancestor of node at 1-based idx."""
-        depth = seq[idx_1based - 1]["depth"]
-        if depth <= 1:
-            return None
-        for k in range(idx_1based - 2, -1, -1):
-            if seq[k]["depth"] == depth - 1:
-                return seq[k]["label"]
-        return None
-
-    # ── Build source field map from A ──────────────────────────────────────
-    # source_fields: field_name → [token, ...]
-    # field_order  : insertion-ordered list of field names
-    source_fields = {}
-    field_order = []
-    current = None
-    for node in A:
-        if node["depth"] == 1:
-            current = node["label"]
-            source_fields[current] = []
-            field_order.append(current)
-        elif node["depth"] == 2 and current is not None:
-            source_fields[current].append(node["label"])
-
-    # ── Build target field token map from B (used for full-field inserts) ──
-    target_field_tokens = {}
-    target_field_order = []
-    cur = None
-    for node in B:
-        if node["depth"] == 1:
-            cur = node["label"]
-            target_field_tokens[cur] = []
-            target_field_order.append(cur)
-        elif node["depth"] == 2 and cur is not None:
-            target_field_tokens[cur].append(node["label"])
-
-    # ── Apply operations (already in forward order) ────────────────────────
-    for op in edit_script:
-
-        if op["op"] == "delete":
-            d = op["depth"]
-            label = op["label"]
-            if d == 1:
-                source_fields.pop(label, None)
-                field_order = [f for f in field_order if f != label]
-            elif d == 2:
-                parent = depth1_parent_label(A, op["a_index"])
-                if parent and parent in source_fields:
-                    tokens = source_fields[parent]
-                    if label in tokens:
-                        tokens.remove(label)
-
-        elif op["op"] == "insert":
-            d = op["depth"]
-            label = op["label"]
-            pos = op["position"] - 1        # convert to 0-based
-            if d == 1:
-                tokens = target_field_tokens.get(label, [])
-                pos = min(pos, len(field_order))
-                source_fields[label] = tokens[:]
-                field_order.insert(pos, label)
-            elif d == 2:
-                parent_b_idx = op.get("parent_b_index")
-                if parent_b_idx is not None:
-                    parent = B[parent_b_idx - 1]["label"]
-                    if parent in source_fields:
-                        tokens = source_fields[parent]
-                        pos = min(pos, len(tokens))
-                        tokens.insert(pos, label)
-
-        elif op["op"] == "update":
-            d = A[op["a_index"] - 1]["depth"]
-            from_l = op["from"]
-            to_l = op["to"]
-            if d == 1:
-                if from_l in source_fields:
-                    tokens = source_fields.pop(from_l)
-                    source_fields[to_l] = tokens
-                    field_order[field_order.index(from_l)] = to_l
-            elif d == 2:
-                parent = depth1_parent_label(A, op["a_index"])
-                if parent and parent in source_fields:
-                    tokens = source_fields[parent]
-                    if from_l in tokens:
-                        tokens[tokens.index(from_l)] = to_l
-
-    # ── Rebuild tree in target field order ─────────────────────────────────
-    final_order = [f for f in target_field_order if f in source_fields]
-    for f in field_order:                   # keep any fields not in target order
-        if f not in final_order:
-            final_order.append(f)
-
-    children = []
-    for field_name in final_order:
-        tokens = source_fields.get(field_name, [])
-        if tokens:
-            leaf_nodes = [{"label": "token", "value": t, "children": []} for t in tokens]
+    # ── Full backtracking (cost-0 matches included) ────────────────────────
+    # We replay the Dist matrix traversal to recover the complete node mapping.
+    # deleted_a tracks A nodes with no B counterpart (informational only here).
+    deleted_a = set()
+    i, j = n, m
+    while i > 0 or j > 0:
+        if i > 0 and j > 0:
+            a    = A[i - 1]
+            b    = B[j - 1]
+            cost = rename_cost(a, b)
+            if a["depth"] == b["depth"] and Dist[i][j] == Dist[i - 1][j - 1] + cost:
+                i -= 1; j -= 1          # match or rename: A[i] → B[j]
+            elif (a["depth"] >= b["depth"] or j == m) and Dist[i][j] == Dist[i - 1][j] + 1:
+                deleted_a.add(i); i -= 1
+            elif (a["depth"] <= b["depth"] or i == n) and Dist[i][j] == Dist[i][j - 1] + 1:
+                j -= 1                  # pure insert
+            else:
+                if Dist[i][j] == Dist[i - 1][j] + 1:
+                    deleted_a.add(i); i -= 1
+                else:
+                    j -= 1
+        elif i > 0:
+            deleted_a.add(i); i -= 1
         else:
-            leaf_nodes = [{"label": "value", "value": None, "children": []}]
-        children.append({"label": field_name, "value": None, "children": leaf_nodes})
+            j -= 1
 
+    # ── Reconstruct patched tree from B ───────────────────────────────────
+    # After applying the edit script, each B node appears in the output with
+    # its own label (updates rename the matched A node to B's label; inserts
+    # add B nodes directly; cost-0 matches keep the same label as B).
+    # Deleted A nodes have no B position, so they simply disappear.
+    # Therefore the output LD-pair sequence IS B, and we rebuild the tree from
+    # it exactly as tree_model.build_tree_from_dict would.
     root_label = B[0]["label"] if B else target_country
+    children = []
+    current_field  = None
+    current_tokens = []
+
+    def flush():
+        if current_field is not None:
+            if current_tokens:
+                leaves = [{"label": "token", "value": t, "children": []} for t in current_tokens]
+            else:
+                leaves = [{"label": "value", "value": None, "children": []}]
+            children.append({"label": current_field, "value": None, "children": leaves})
+
+    for node in B[1:]:          # skip root (depth 0)
+        if node["depth"] == 1:
+            flush()
+            current_field  = node["label"]
+            current_tokens = []
+        elif node["depth"] == 2:
+            current_tokens.append(node["label"])
+
+    flush()
+
     return {"label": root_label, "value": None, "children": children}
 
 

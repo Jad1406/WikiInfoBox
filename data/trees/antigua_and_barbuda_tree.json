@@ -8,67 +8,97 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "St.",
+                    "value": "St",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "John's",
+                    "value": "John",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "17°7′N",
+                    "value": "s",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "61°51′W",
+                    "value": "17",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "﻿",
+                    "value": "7",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "/",
+                    "value": "N",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "﻿",
+                    "value": "61",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "17.117°N",
+                    "value": "51",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "61.850°W",
+                    "value": "W",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "﻿",
+                    "value": "17",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "/",
+                    "value": "117",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "17.117;",
+                    "value": "N",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "-61.850",
+                    "value": "61",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "850",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "W",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "17",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "117",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "61",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "850",
                     "children": []
                 }
             ]
@@ -116,7 +146,12 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "87.3%",
+                    "value": "87",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "3",
                     "children": []
                 },
                 {
@@ -126,7 +161,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "4.7%",
+                    "value": "4",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7",
                     "children": []
                 },
                 {
@@ -136,7 +176,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "2.8%",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "8",
                     "children": []
                 },
                 {
@@ -146,7 +191,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "1.7%",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7",
                     "children": []
                 },
                 {
@@ -156,7 +206,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "1.1%",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1",
                     "children": []
                 },
                 {
@@ -171,7 +226,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "0.7%",
+                    "value": "0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7",
                     "children": []
                 },
                 {
@@ -191,7 +251,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "1.8%",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "8",
                     "children": []
                 },
                 {
@@ -207,7 +272,12 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "92.7%",
+                    "value": "92",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7",
                     "children": []
                 },
                 {
@@ -217,7 +287,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "66.6%",
+                    "value": "66",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6",
                     "children": []
                 },
                 {
@@ -227,7 +302,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "26.1%",
+                    "value": "26",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1",
                     "children": []
                 },
                 {
@@ -242,7 +322,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "3.6%",
+                    "value": "3",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "6",
                     "children": []
                 },
                 {
@@ -252,7 +337,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "1.9%",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "9",
                     "children": []
                 },
                 {
@@ -267,7 +357,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "1.1%",
+                    "value": "1",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "1",
                     "children": []
                 },
                 {
@@ -282,7 +377,12 @@
                 },
                 {
                     "label": "token",
-                    "value": "0.7%",
+                    "value": "0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "7",
                     "children": []
                 },
                 {
@@ -525,7 +625,12 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "$2.37",
+                    "value": "2",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "37",
                     "children": []
                 },
                 {
@@ -535,17 +640,7 @@
                 },
                 {
                     "label": "token",
-                    "value": "(",
-                    "children": []
-                },
-                {
-                    "label": "token",
                     "value": "171st",
-                    "children": []
-                },
-                {
-                    "label": "token",
-                    "value": ")",
                     "children": []
                 }
             ]
@@ -567,22 +662,17 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "106,365",
+                    "value": "106",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "(",
+                    "value": "365",
                     "children": []
                 },
                 {
                     "label": "token",
                     "value": "182nd",
-                    "children": []
-                },
-                {
-                    "label": "token",
-                    "value": ")",
                     "children": []
                 }
             ]
@@ -593,7 +683,12 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "84,816",
+                    "value": "84",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "816",
                     "children": []
                 }
             ]
@@ -604,7 +699,12 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "186/km",
+                    "value": "186",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "km",
                     "children": []
                 },
                 {
@@ -614,12 +714,22 @@
                 },
                 {
                     "label": "token",
-                    "value": "(481.7/sq",
+                    "value": "481",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "mi)",
+                    "value": "7",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "sq",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mi",
                     "children": []
                 }
             ]
@@ -646,22 +756,17 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "$22,630",
+                    "value": "22",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "(",
+                    "value": "630",
                     "children": []
                 },
                 {
                     "label": "token",
                     "value": "51st",
-                    "children": []
-                },
-                {
-                    "label": "token",
-                    "value": ")",
                     "children": []
                 }
             ]
@@ -688,7 +793,12 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "0.851",
+                    "value": "0",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "851",
                     "children": []
                 },
                 {
@@ -703,17 +813,7 @@
                 },
                 {
                     "label": "token",
-                    "value": "(",
-                    "children": []
-                },
-                {
-                    "label": "token",
                     "value": "53rd",
-                    "children": []
-                },
-                {
-                    "label": "token",
-                    "value": ")",
                     "children": []
                 }
             ]
@@ -739,17 +839,7 @@
                 },
                 {
                     "label": "token",
-                    "value": "(",
-                    "children": []
-                },
-                {
-                    "label": "token",
                     "value": "XCD",
-                    "children": []
-                },
-                {
-                    "label": "token",
-                    "value": ")",
                     "children": []
                 }
             ]
@@ -765,22 +855,17 @@
                 },
                 {
                     "label": "token",
-                    "value": "-04:00",
+                    "value": "04",
                     "children": []
                 },
                 {
                     "label": "token",
-                    "value": "(",
+                    "value": "00",
                     "children": []
                 },
                 {
                     "label": "token",
                     "value": "AST",
-                    "children": []
-                },
-                {
-                    "label": "token",
-                    "value": ")",
                     "children": []
                 }
             ]
@@ -791,7 +876,17 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "dd/mm/yyyy",
+                    "value": "dd",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "mm",
+                    "children": []
+                },
+                {
+                    "label": "token",
+                    "value": "yyyy",
                     "children": []
                 }
             ]
@@ -802,7 +897,7 @@
             "children": [
                 {
                     "label": "token",
-                    "value": "+1",
+                    "value": "1",
                     "children": []
                 }
             ]
@@ -824,7 +919,7 @@
             "children": [
                 {
                     "label": "token",
-                    "value": ".ag",
+                    "value": "ag",
                     "children": []
                 }
             ]

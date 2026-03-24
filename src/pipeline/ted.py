@@ -32,7 +32,7 @@ def build_ld_pairs(root):
         # Leaf content nodes (both "value" and "token" labels) use their
         # stored text as the LD-pair label so individual tokens appear as
         # proper labeled nodes in the sequence.
-        effective_label = value if (label in ("value", "token") and value is not None) else label
+        effective_label = value if (label == "token" and value is not None) else label
         ld_pairs.append({
             "label": effective_label,
             "depth": depth
@@ -44,8 +44,22 @@ def build_ld_pairs(root):
     return ld_pairs
 
 
-def rename_cost(p1, p2):
-    return 0 if p1.get("label") == p2.get("label") else 1
+def _as_number(s: str) -> float | None:
+    """Returns a float if s is a valid number (strips commas for e.g. '1,000'), else None."""
+    try:
+        return float(s.replace(",", ""))
+    except (ValueError, AttributeError):
+        return None
+
+
+def rename_cost(p1: dict, p2: dict) -> int:
+    l1 = p1.get("label")
+    l2 = p2.get("label")
+    if isinstance(l1, str) and isinstance(l2, str):
+        n1, n2 = _as_number(l1), _as_number(l2)
+        if n1 is not None and n2 is not None:
+            return 0 if n1 == n2 else 1
+    return 0 if l1 == l2 else 1
 
 
 # Module-level storage: chawathe_distance saves its Dist matrix here so
@@ -91,7 +105,9 @@ def chawathe_distance(node1, node2):
             options = []
 
             # Condition 1: A*[i].d == B*[j].d  → Update
-            if a["depth"] == b["depth"]:
+            # Field-level nodes (depth 1) may only be updated if their labels match,
+            # preventing phantom renames between unrelated fields.
+            if a["depth"] == b["depth"] and (a["depth"] != 1 or a["label"] == b["label"]):
                 options.append(Dist[i - 1][j - 1] + rename_cost(a, b))
 
             # Condition 2: A*[i].d >= B*[j].d  OR  j == |B*|  → Delete
@@ -165,22 +181,16 @@ def extract_edit_script(node1, node2):
     Step 3 (ii) — Inverse the order of operations:
       Reverse the remaining list to obtain the forward edit script.
 
-    Uses the Dist matrix stored by the last chawathe_distance call.
-    If chawathe_distance has not yet been called, runs it automatically.
+    Always recomputes chawathe_distance(node1, node2) so the Dist matrix
+    is guaranteed to match the given trees. This removes the hidden
+    dependency on _last_dp being pre-populated by a prior call.
     """
-    if _last_dp["Dist"] is not None:
-        A    = _last_dp["A"]
-        B    = _last_dp["B"]
-        Dist = _last_dp["Dist"]
-        n    = _last_dp["n"]
-        m    = _last_dp["m"]
-    else:
-        chawathe_distance(node1, node2)
-        A    = _last_dp["A"]
-        B    = _last_dp["B"]
-        Dist = _last_dp["Dist"]
-        n    = _last_dp["n"]
-        m    = _last_dp["m"]
+    chawathe_distance(node1, node2)
+    A    = _last_dp["A"]
+    B    = _last_dp["B"]
+    Dist = _last_dp["Dist"]
+    n    = _last_dp["n"]
+    m    = _last_dp["m"]
 
     # --- Step 1: Navigate Dist[n][m] → Dist[0][0] ---
     raw_ops = []
@@ -193,7 +203,7 @@ def extract_edit_script(node1, node2):
             cost = rename_cost(a, b)
 
             # Condition 1: same depth → Upd(A*_i, B*_j)
-            if a["depth"] == b["depth"] and Dist[i][j] == Dist[i - 1][j - 1] + cost:
+            if a["depth"] == b["depth"] and (a["depth"] != 1 or a["label"] == b["label"]) and Dist[i][j] == Dist[i - 1][j - 1] + cost:
                 raw_ops.append({
                     "op": "update",
                     "a_index": i,

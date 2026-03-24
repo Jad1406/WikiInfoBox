@@ -70,7 +70,7 @@ def run_pair_pipeline(source_country, target_country):
 
     save_diff(source_country, target_country, comparison)
 
-    edit_script = generate_edit_script(source_country, target_country, comparison)
+    edit_script = generate_edit_script(source_country, target_country)
     save_edit_script(source_country, target_country, edit_script)
 
     patched_tree = apply_patch(source_country, target_country)

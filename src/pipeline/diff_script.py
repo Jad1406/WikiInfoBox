@@ -23,20 +23,11 @@ def save_diff(country1, country2, comparison_result):
     print(f"Diff JSON saved to: {file_path}")
 
 
-def generate_edit_script(country1, country2, comparison_result=None):
+def generate_edit_script(country1, country2):
     """
-    Extracts the edit script by backtracking through the Chawathe Dist matrix.
-
-    Replaces the previous field-map comparison approach with the proper
-    TED backtracking as defined in the lecture:
-      - Navigate Dist[|A*|][|B*|] → Dist[0][0]
-      - Collect Upd / Del / Ins operations in reverse
-      - Reverse order and strip costless updates
-
-    Each operation in the returned list has one of these shapes:
-      {"op": "update", "a_index": i, "b_index": j, "from": "...", "to": "...", "cost": 1}
-      {"op": "delete", "a_index": i, "label": "...", "depth": d}
-      {"op": "insert", "b_index": j, "label": "...", "depth": d}
+    Loads both trees and extracts the edit script by backtracking through
+    the Chawathe Dist matrix. chawathe_distance is always recomputed inside
+    extract_edit_script, so no prior call to compare_trees is required.
     """
     tree1 = load_tree_json(country1)
     tree2 = load_tree_json(country2)

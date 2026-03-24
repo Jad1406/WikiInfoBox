@@ -22,17 +22,16 @@ def apply_patch(source_country, target_country):
     """
     Applies the edit script to the source tree, producing the patched tree.
 
-    Chawathe's DP proves that the minimum-cost edit script transforms A into B.
-    However, the algorithm matches nodes globally across the whole LD-pair
-    sequence, so a depth-2 token in one source field may be matched (update/
-    delete) against a depth-2 token in a completely different target field.
-    Trying to apply those operations field-by-field therefore silently misfires.
+    Backtracking uses the same three conditions as chawathe_distance and
+    extract_edit_script, including the depth-1 field guard that prevents
+    phantom renames between unrelated fields:
 
-    The correct approach: by construction of the edit script, the result of
-    applying every operation to A is exactly B.  We verify this by replaying
-    the full backtracking (including cost-0 matches) over the Dist matrix, then
-    reconstruct the patched tree directly from the resulting B-order LD-pair
-    sequence — which is guaranteed to equal the target tree.
+      Condition 1 (update): same depth AND (depth != 1 OR labels match)
+      Condition 2 (delete): A*[i].d >= B*[j].d  OR  j == |B*|
+      Condition 3 (insert): A*[i].d <= B*[j].d  OR  i == |A*|
+
+    Since TED guarantees the edit script transforms A into B, the patched
+    tree is reconstructed directly from B's LD-pair sequence.
     """
     from pipeline.ted import chawathe_distance, rename_cost, _last_dp
 
@@ -47,29 +46,26 @@ def apply_patch(source_country, target_country):
     n    = _last_dp["n"]
     m    = _last_dp["m"]
 
-    # ── Full backtracking (cost-0 matches included) ────────────────────────
-    # We replay the Dist matrix traversal to recover the complete node mapping.
-    # deleted_a tracks A nodes with no B counterpart (informational only here).
-    deleted_a = set()
     i, j = n, m
     while i > 0 or j > 0:
         if i > 0 and j > 0:
             a    = A[i - 1]
             b    = B[j - 1]
             cost = rename_cost(a, b)
-            if a["depth"] == b["depth"] and Dist[i][j] == Dist[i - 1][j - 1] + cost:
+            # Condition 1: same depth with depth-1 field guard (mirrors chawathe_distance)
+            if a["depth"] == b["depth"] and (a["depth"] != 1 or a["label"] == b["label"]) and Dist[i][j] == Dist[i - 1][j - 1] + cost:
                 i -= 1; j -= 1          # match or rename: A[i] → B[j]
             elif (a["depth"] >= b["depth"] or j == m) and Dist[i][j] == Dist[i - 1][j] + 1:
-                deleted_a.add(i); i -= 1
+                i -= 1                  # delete A[i]
             elif (a["depth"] <= b["depth"] or i == n) and Dist[i][j] == Dist[i][j - 1] + 1:
-                j -= 1                  # pure insert
+                j -= 1                  # insert B[j]
             else:
                 if Dist[i][j] == Dist[i - 1][j] + 1:
-                    deleted_a.add(i); i -= 1
+                    i -= 1
                 else:
                     j -= 1
         elif i > 0:
-            deleted_a.add(i); i -= 1
+            i -= 1
         else:
             j -= 1
 
